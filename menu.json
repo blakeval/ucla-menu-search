@@ -1,13 +1,13 @@
 {
-  "scraped_date": "2026-12-15",
+  "scraped_date": "2026-12-16",
   "date_extracted_from_page": true,
   "scraped_at": "2026-12-16",
-  "is_stale": true,
+  "is_stale": false,
   "hall_dates": {
-    "Bruin Plate": "2026-12-15",
-    "De Neve Dining": "2026-12-15",
-    "Epicuria at Covel": "2026-12-15",
-    "Feast at Rieber": "2026-12-15"
+    "Bruin Plate": "2026-12-16",
+    "De Neve Dining": "2026-12-16",
+    "Epicuria at Covel": "2026-12-16",
+    "Feast at Rieber": "2026-12-16"
   },
   "item_count": 0,
   "total_items_seen": 0,
