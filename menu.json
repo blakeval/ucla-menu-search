@@ -1,46 +1,68 @@
 {
-  "scraped_date": "2026-12-18",
+  "scraped_date": "2026-12-19",
   "date_extracted_from_page": true,
-  "scraped_at": "2026-12-18",
+  "scraped_at": "2026-12-19",
   "is_stale": false,
   "hall_dates": {
-    "Bruin Plate": "2026-12-18",
-    "De Neve Dining": "2026-12-18",
-    "Epicuria at Covel": "2026-12-18",
-    "Feast at Rieber": "2026-12-18"
+    "Bruin Plate": "2026-12-19",
+    "De Neve Dining": "2026-12-19",
+    "Epicuria at Covel": "2026-12-19",
+    "Feast at Rieber": "2026-12-19"
   },
-  "item_count": 9,
-  "total_items_seen": 38,
+  "item_count": 12,
+  "total_items_seen": 42,
   "items": [
     {
       "hall": "De Neve Dining",
       "meal": "Lunch",
-      "station": "The Front Burner",
-      "name": "Beyond Beef Bowl",
+      "station": "The Kitchen",
+      "name": "Scrambled Eggs",
       "tags": [
-        "Vegan food item",
+        "Vegetarian food item",
         "Low carbon footprint food item",
-        "Contains soy",
-        "Contains wheat"
+        "Contains egg"
       ],
       "has_fish": false,
       "has_shellfish": false,
-      "recipe_url": "/menu-item/?recipe=6270"
+      "recipe_url": "/menu-item/?recipe=6542"
     },
     {
       "hall": "De Neve Dining",
       "meal": "Lunch",
       "station": "The Kitchen",
-      "name": "Pork Carnitas Nachos w/ Monterrey Jack Cheese Sauce",
+      "name": "Fried Eggs",
       "tags": [
-        "Contains soy",
-        "Contains Gluten",
-        "Contains wheat",
-        "Contains dairy"
+        "Vegetarian food item",
+        "Low carbon footprint food item",
+        "Contains egg"
       ],
       "has_fish": false,
       "has_shellfish": false,
-      "recipe_url": "/menu-item/?recipe=3367"
+      "recipe_url": "/menu-item/?recipe=6121"
+    },
+    {
+      "hall": "De Neve Dining",
+      "meal": "Lunch",
+      "station": "The Kitchen",
+      "name": "Scrambled Egg Whites",
+      "tags": [
+        "Vegetarian food item",
+        "Low carbon footprint food item",
+        "Contains egg"
+      ],
+      "has_fish": false,
+      "has_shellfish": false,
+      "recipe_url": "/menu-item/?recipe=9742"
+    },
+    {
+      "hall": "De Neve Dining",
+      "meal": "Lunch",
+      "station": "The Kitchen",
+      "name": "Pork Sausage",
+      "tags": [],
+      "has_fish": false,
+      "has_shellfish": false,
+      "recipe_url": "/menu-item/?recipe=2031"
     },
     {
       "hall": "De Neve Dining",
@@ -100,20 +122,19 @@
       "hall": "De Neve Dining",
       "meal": "Lunch",
       "station": "The Grill",
-      "name": "Pastrami Burger",
+      "name": "Maple Bacon Breakfast Burger",
       "tags": [
         "High carbon footprint food item",
-        "Contains soy",
-        "Contains Gluten",
-        "Contains wheat",
-        "Contains sesame seeds",
         "Contains dairy",
+        "Contains Gluten",
         "Contains egg",
-        "Food item prepared with alcohol"
+        "Contains wheat",
+        "Contains soy",
+        "Contains sesame seeds"
       ],
       "has_fish": false,
       "has_shellfish": false,
-      "recipe_url": "/menu-item/?recipe=2601"
+      "recipe_url": "/menu-item/?recipe=2377"
     },
     {
       "hall": "De Neve Dining",
@@ -136,13 +157,21 @@
       "hall": "De Neve Dining",
       "meal": "Lunch",
       "station": "Harvest Kitchen",
-      "name": "BBQ Chipotle Chicken Thigh",
-      "tags": [
-        "Contains soy"
-      ],
+      "name": "Spicy Peruvian Chicken",
+      "tags": [],
       "has_fish": false,
       "has_shellfish": false,
-      "recipe_url": "/menu-item/?recipe=6912"
+      "recipe_url": "/menu-item/?recipe=3169"
+    },
+    {
+      "hall": "De Neve Dining",
+      "meal": "Lunch",
+      "station": "Harvest Kitchen",
+      "name": "Chicken Tortilla Soup",
+      "tags": [],
+      "has_fish": false,
+      "has_shellfish": false,
+      "recipe_url": "/menu-item/?recipe=1976"
     },
     {
       "hall": "De Neve Dining",
