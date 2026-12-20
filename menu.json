@@ -1,15 +1,15 @@
 {
-  "scraped_date": "2026-12-19",
+  "scraped_date": "2026-12-20",
   "date_extracted_from_page": true,
-  "scraped_at": "2026-12-19",
+  "scraped_at": "2026-12-20",
   "is_stale": false,
   "hall_dates": {
-    "Bruin Plate": "2026-12-19",
-    "De Neve Dining": "2026-12-19",
-    "Epicuria at Covel": "2026-12-19",
-    "Feast at Rieber": "2026-12-19"
+    "Bruin Plate": "2026-12-20",
+    "De Neve Dining": "2026-12-20",
+    "Epicuria at Covel": "2026-12-20",
+    "Feast at Rieber": "2026-12-20"
   },
-  "item_count": 12,
+  "item_count": 13,
   "total_items_seen": 42,
   "items": [
     {
@@ -63,6 +63,20 @@
       "has_fish": false,
       "has_shellfish": false,
       "recipe_url": "/menu-item/?recipe=2031"
+    },
+    {
+      "hall": "De Neve Dining",
+      "meal": "Lunch",
+      "station": "The Pizzeria",
+      "name": "Garlic Chicken Pizza",
+      "tags": [
+        "Contains dairy",
+        "Contains Gluten",
+        "Contains wheat"
+      ],
+      "has_fish": false,
+      "has_shellfish": false,
+      "recipe_url": "/menu-item/?recipe=1882"
     },
     {
       "hall": "De Neve Dining",
@@ -122,10 +136,9 @@
       "hall": "De Neve Dining",
       "meal": "Lunch",
       "station": "The Grill",
-      "name": "Maple Bacon Breakfast Burger",
+      "name": "Brunch Burger",
       "tags": [
         "High carbon footprint food item",
-        "Contains dairy",
         "Contains Gluten",
         "Contains egg",
         "Contains wheat",
@@ -134,7 +147,7 @@
       ],
       "has_fish": false,
       "has_shellfish": false,
-      "recipe_url": "/menu-item/?recipe=2377"
+      "recipe_url": "/menu-item/?recipe=1933"
     },
     {
       "hall": "De Neve Dining",
@@ -157,21 +170,21 @@
       "hall": "De Neve Dining",
       "meal": "Lunch",
       "station": "Harvest Kitchen",
-      "name": "Spicy Peruvian Chicken",
+      "name": "Garlic Marinated Chicken Thigh",
       "tags": [],
       "has_fish": false,
       "has_shellfish": false,
-      "recipe_url": "/menu-item/?recipe=3169"
+      "recipe_url": "/menu-item/?recipe=6907"
     },
     {
       "hall": "De Neve Dining",
       "meal": "Lunch",
       "station": "Harvest Kitchen",
-      "name": "Chicken Tortilla Soup",
+      "name": "Rustic Sausage Potato Kale Soup",
       "tags": [],
       "has_fish": false,
       "has_shellfish": false,
-      "recipe_url": "/menu-item/?recipe=1976"
+      "recipe_url": "/menu-item/?recipe=10041"
     },
     {
       "hall": "De Neve Dining",
