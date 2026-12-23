@@ -1,50 +1,22 @@
 {
-  "scraped_date": "2026-12-22",
+  "scraped_date": "2026-12-23",
   "date_extracted_from_page": true,
-  "scraped_at": "2026-12-22",
+  "scraped_at": "2026-12-23",
   "is_stale": false,
   "hall_dates": {
-    "Bruin Plate": "2026-12-22",
-    "De Neve Dining": "2026-12-22",
-    "Epicuria at Covel": "2026-12-22",
-    "Feast at Rieber": "2026-12-22"
+    "Bruin Plate": "2026-12-23",
+    "De Neve Dining": "2026-12-23",
+    "Epicuria at Covel": "2026-12-23",
+    "Feast at Rieber": "2026-12-23"
   },
-  "item_count": 13,
-  "total_items_seen": 40,
+  "item_count": 11,
+  "total_items_seen": 39,
   "items": [
     {
       "hall": "De Neve Dining",
       "meal": "Lunch",
-      "station": "The Front Burner",
-      "name": "Honey Roasted Chicken",
-      "tags": [
-        "Contains dairy"
-      ],
-      "has_fish": false,
-      "has_shellfish": false,
-      "recipe_url": "/menu-item/?recipe=6359"
-    },
-    {
-      "hall": "De Neve Dining",
-      "meal": "Lunch",
       "station": "The Kitchen",
-      "name": "Choripan Sausage Sandwich",
-      "tags": [
-        "Contains soy",
-        "Contains Gluten",
-        "Contains wheat",
-        "Contains dairy",
-        "Contains egg"
-      ],
-      "has_fish": false,
-      "has_shellfish": false,
-      "recipe_url": "/menu-item/?recipe=2672"
-    },
-    {
-      "hall": "De Neve Dining",
-      "meal": "Lunch",
-      "station": "The Pizzeria",
-      "name": "Ham & Roasted Pepper Pizza",
+      "name": "Cajun Chicken Wings",
       "tags": [
         "Contains Gluten",
         "Contains wheat",
@@ -52,21 +24,21 @@
       ],
       "has_fish": false,
       "has_shellfish": false,
-      "recipe_url": "/menu-item/?recipe=6294"
+      "recipe_url": "/menu-item/?recipe=6477"
     },
     {
       "hall": "De Neve Dining",
       "meal": "Lunch",
       "station": "The Pizzeria",
-      "name": "Garlic Chicken Pizza",
+      "name": "Blackened BBQ Chicken Pizza",
       "tags": [
-        "Contains dairy",
         "Contains Gluten",
-        "Contains wheat"
+        "Contains wheat",
+        "Contains dairy"
       ],
       "has_fish": false,
       "has_shellfish": false,
-      "recipe_url": "/menu-item/?recipe=1882"
+      "recipe_url": "/menu-item/?recipe=6636"
     },
     {
       "hall": "De Neve Dining",
@@ -126,34 +98,38 @@
       "hall": "De Neve Dining",
       "meal": "Lunch",
       "station": "The Grill",
-      "name": "Pancetta & Provolone Burger",
+      "name": "Tabasco Beef Burger",
       "tags": [
         "High carbon footprint food item",
+        "Halal food item",
         "Contains soy",
         "Contains Gluten",
         "Contains wheat",
         "Contains sesame seeds",
-        "Contains dairy"
+        "Contains dairy",
+        "Contains egg"
       ],
       "has_fish": false,
       "has_shellfish": false,
-      "recipe_url": "/menu-item/?recipe=1847"
+      "recipe_url": "/menu-item/?recipe=1287"
     },
     {
       "hall": "De Neve Dining",
       "meal": "Lunch",
       "station": "The Grill",
-      "name": "Chimichurri Chicken Sandwich",
+      "name": "Shrimp Po Boy Sandwich",
       "tags": [
+        "Contains fish",
         "Contains soy",
+        "Crustacean shellfish food item",
         "Contains Gluten",
         "Contains wheat",
-        "Contains sesame seeds",
-        "Contains egg"
+        "Contains egg",
+        "Food item prepared with alcohol"
       ],
       "has_fish": false,
       "has_shellfish": false,
-      "recipe_url": "/menu-item/?recipe=2599"
+      "recipe_url": "/menu-item/?recipe=1296"
     },
     {
       "hall": "De Neve Dining",
@@ -176,23 +152,24 @@
       "hall": "De Neve Dining",
       "meal": "Lunch",
       "station": "Harvest Kitchen",
-      "name": "Chimichurri Shrimp",
+      "name": "Spicy Shrimp and Okra Stew",
       "tags": [
-        "Crustacean shellfish food item"
+        "Crustacean shellfish food item",
+        "Contains dairy"
       ],
       "has_fish": false,
       "has_shellfish": false,
-      "recipe_url": "/menu-item/?recipe=9871"
+      "recipe_url": "/menu-item/?recipe=6334"
     },
     {
       "hall": "De Neve Dining",
       "meal": "Lunch",
       "station": "Harvest Kitchen",
-      "name": "Rustic Sausage Potato Kale Soup",
+      "name": "Chicken Tortilla Soup",
       "tags": [],
       "has_fish": false,
       "has_shellfish": false,
-      "recipe_url": "/menu-item/?recipe=10041"
+      "recipe_url": "/menu-item/?recipe=1976"
     },
     {
       "hall": "De Neve Dining",
