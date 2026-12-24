@@ -1,36 +1,75 @@
 {
-  "scraped_date": "2026-12-23",
+  "scraped_date": "2026-12-24",
   "date_extracted_from_page": true,
-  "scraped_at": "2026-12-23",
+  "scraped_at": "2026-12-24",
   "is_stale": false,
   "hall_dates": {
-    "Bruin Plate": "2026-12-23",
-    "De Neve Dining": "2026-12-23",
-    "Epicuria at Covel": "2026-12-23",
-    "Feast at Rieber": "2026-12-23"
+    "Bruin Plate": "2026-12-24",
+    "De Neve Dining": "2026-12-24",
+    "Epicuria at Covel": "2026-12-24",
+    "Feast at Rieber": "2026-12-24"
   },
-  "item_count": 11,
-  "total_items_seen": 39,
+  "item_count": 15,
+  "total_items_seen": 40,
   "items": [
     {
       "hall": "De Neve Dining",
       "meal": "Lunch",
-      "station": "The Kitchen",
-      "name": "Cajun Chicken Wings",
+      "station": "The Front Burner",
+      "name": "BBQ Pork Tenderloin",
+      "tags": [],
+      "has_fish": false,
+      "has_shellfish": false,
+      "recipe_url": "/menu-item/?recipe=6360"
+    },
+    {
+      "hall": "De Neve Dining",
+      "meal": "Lunch",
+      "station": "The Front Burner",
+      "name": "Spicy BBQ Tofu Steak",
       "tags": [
-        "Contains Gluten",
-        "Contains wheat",
-        "Contains dairy"
+        "Vegan food item",
+        "Low carbon footprint food item",
+        "Contains soy"
       ],
       "has_fish": false,
       "has_shellfish": false,
-      "recipe_url": "/menu-item/?recipe=6477"
+      "recipe_url": "/menu-item/?recipe=7299"
+    },
+    {
+      "hall": "De Neve Dining",
+      "meal": "Lunch",
+      "station": "The Kitchen",
+      "name": "Smoked Chicken w/ Alabama White Sauce",
+      "tags": [
+        "Contains soy",
+        "Contains egg"
+      ],
+      "has_fish": false,
+      "has_shellfish": false,
+      "recipe_url": "/menu-item/?recipe=6401"
+    },
+    {
+      "hall": "De Neve Dining",
+      "meal": "Lunch",
+      "station": "The Kitchen",
+      "name": "Beyond Chicken Tenders",
+      "tags": [
+        "Vegan food item",
+        "Low carbon footprint food item",
+        "Contains Gluten",
+        "Contains wheat",
+        "Contains soy"
+      ],
+      "has_fish": false,
+      "has_shellfish": false,
+      "recipe_url": "/menu-item/?recipe=6188"
     },
     {
       "hall": "De Neve Dining",
       "meal": "Lunch",
       "station": "The Pizzeria",
-      "name": "Blackened BBQ Chicken Pizza",
+      "name": "Carolina BBQ Pulled Pork Pizza",
       "tags": [
         "Contains Gluten",
         "Contains wheat",
@@ -38,7 +77,21 @@
       ],
       "has_fish": false,
       "has_shellfish": false,
-      "recipe_url": "/menu-item/?recipe=6636"
+      "recipe_url": "/menu-item/?recipe=1853"
+    },
+    {
+      "hall": "De Neve Dining",
+      "meal": "Lunch",
+      "station": "The Pizzeria",
+      "name": "Garlic Chicken Pizza",
+      "tags": [
+        "Contains dairy",
+        "Contains Gluten",
+        "Contains wheat"
+      ],
+      "has_fish": false,
+      "has_shellfish": false,
+      "recipe_url": "/menu-item/?recipe=1882"
     },
     {
       "hall": "De Neve Dining",
@@ -98,38 +151,33 @@
       "hall": "De Neve Dining",
       "meal": "Lunch",
       "station": "The Grill",
-      "name": "Tabasco Beef Burger",
+      "name": "BBQ Turkey Burger",
       "tags": [
-        "High carbon footprint food item",
-        "Halal food item",
         "Contains soy",
         "Contains Gluten",
         "Contains wheat",
         "Contains sesame seeds",
-        "Contains dairy",
-        "Contains egg"
+        "Contains dairy"
       ],
       "has_fish": false,
       "has_shellfish": false,
-      "recipe_url": "/menu-item/?recipe=1287"
+      "recipe_url": "/menu-item/?recipe=7093"
     },
     {
       "hall": "De Neve Dining",
       "meal": "Lunch",
       "station": "The Grill",
-      "name": "Shrimp Po Boy Sandwich",
+      "name": "Carolina Pulled Pork Sandwich",
       "tags": [
-        "Contains fish",
         "Contains soy",
-        "Crustacean shellfish food item",
         "Contains Gluten",
         "Contains wheat",
-        "Contains egg",
-        "Food item prepared with alcohol"
+        "Contains sesame seeds",
+        "Contains egg"
       ],
       "has_fish": false,
       "has_shellfish": false,
-      "recipe_url": "/menu-item/?recipe=1296"
+      "recipe_url": "/menu-item/?recipe=7177"
     },
     {
       "hall": "De Neve Dining",
@@ -152,24 +200,24 @@
       "hall": "De Neve Dining",
       "meal": "Lunch",
       "station": "Harvest Kitchen",
-      "name": "Spicy Shrimp and Okra Stew",
+      "name": "BBQ Beef Chili",
       "tags": [
-        "Crustacean shellfish food item",
-        "Contains dairy"
+        "High carbon footprint food item",
+        "Contains Gluten"
       ],
       "has_fish": false,
       "has_shellfish": false,
-      "recipe_url": "/menu-item/?recipe=6334"
+      "recipe_url": "/menu-item/?recipe=9876"
     },
     {
       "hall": "De Neve Dining",
       "meal": "Lunch",
       "station": "Harvest Kitchen",
-      "name": "Chicken Tortilla Soup",
+      "name": "Rustic Sausage Potato Kale Soup",
       "tags": [],
       "has_fish": false,
       "has_shellfish": false,
-      "recipe_url": "/menu-item/?recipe=1976"
+      "recipe_url": "/menu-item/?recipe=10041"
     },
     {
       "hall": "De Neve Dining",
