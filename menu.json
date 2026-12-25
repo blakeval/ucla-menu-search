@@ -1,83 +1,47 @@
 {
-  "scraped_date": "2026-12-24",
+  "scraped_date": "2026-12-25",
   "date_extracted_from_page": true,
-  "scraped_at": "2026-12-24",
+  "scraped_at": "2026-12-25",
   "is_stale": false,
   "hall_dates": {
-    "Bruin Plate": "2026-12-24",
-    "De Neve Dining": "2026-12-24",
-    "Epicuria at Covel": "2026-12-24",
-    "Feast at Rieber": "2026-12-24"
+    "Bruin Plate": "2026-12-25",
+    "De Neve Dining": "2026-12-25",
+    "Epicuria at Covel": "2026-12-25",
+    "Feast at Rieber": "2026-12-25"
   },
-  "item_count": 15,
-  "total_items_seen": 40,
+  "item_count": 10,
+  "total_items_seen": 38,
   "items": [
     {
       "hall": "De Neve Dining",
       "meal": "Lunch",
       "station": "The Front Burner",
-      "name": "BBQ Pork Tenderloin",
-      "tags": [],
-      "has_fish": false,
-      "has_shellfish": false,
-      "recipe_url": "/menu-item/?recipe=6360"
-    },
-    {
-      "hall": "De Neve Dining",
-      "meal": "Lunch",
-      "station": "The Front Burner",
-      "name": "Spicy BBQ Tofu Steak",
-      "tags": [
-        "Vegan food item",
-        "Low carbon footprint food item",
-        "Contains soy"
-      ],
-      "has_fish": false,
-      "has_shellfish": false,
-      "recipe_url": "/menu-item/?recipe=7299"
-    },
-    {
-      "hall": "De Neve Dining",
-      "meal": "Lunch",
-      "station": "The Kitchen",
-      "name": "Smoked Chicken w/ Alabama White Sauce",
+      "name": "Pork Torta Ahogada",
       "tags": [
         "Contains soy",
+        "Contains Gluten",
+        "Contains wheat",
+        "Contains dairy",
         "Contains egg"
       ],
       "has_fish": false,
       "has_shellfish": false,
-      "recipe_url": "/menu-item/?recipe=6401"
+      "recipe_url": "/menu-item/?recipe=6367"
     },
     {
       "hall": "De Neve Dining",
       "meal": "Lunch",
       "station": "The Kitchen",
-      "name": "Beyond Chicken Tenders",
+      "name": "Chicken Pibil Nachos w/ Jalapeno Cheese Sauce",
       "tags": [
-        "Vegan food item",
-        "Low carbon footprint food item",
-        "Contains Gluten",
-        "Contains wheat",
-        "Contains soy"
-      ],
-      "has_fish": false,
-      "has_shellfish": false,
-      "recipe_url": "/menu-item/?recipe=6188"
-    },
-    {
-      "hall": "De Neve Dining",
-      "meal": "Lunch",
-      "station": "The Pizzeria",
-      "name": "Carolina BBQ Pulled Pork Pizza",
-      "tags": [
+        "Contains soy",
         "Contains Gluten",
         "Contains wheat",
         "Contains dairy"
       ],
       "has_fish": false,
       "has_shellfish": false,
-      "recipe_url": "/menu-item/?recipe=1853"
+      "recipe_url": "/menu-item/?recipe=1614"
     },
     {
       "hall": "De Neve Dining",
@@ -151,33 +115,18 @@
       "hall": "De Neve Dining",
       "meal": "Lunch",
       "station": "The Grill",
-      "name": "BBQ Turkey Burger",
+      "name": "Hot Dog Beef Olvera",
       "tags": [
+        "High carbon footprint food item",
         "Contains soy",
-        "Contains Gluten",
         "Contains wheat",
         "Contains sesame seeds",
-        "Contains dairy"
-      ],
-      "has_fish": false,
-      "has_shellfish": false,
-      "recipe_url": "/menu-item/?recipe=7093"
-    },
-    {
-      "hall": "De Neve Dining",
-      "meal": "Lunch",
-      "station": "The Grill",
-      "name": "Carolina Pulled Pork Sandwich",
-      "tags": [
-        "Contains soy",
-        "Contains Gluten",
-        "Contains wheat",
-        "Contains sesame seeds",
+        "Contains dairy",
         "Contains egg"
       ],
       "has_fish": false,
       "has_shellfish": false,
-      "recipe_url": "/menu-item/?recipe=7177"
+      "recipe_url": "/menu-item/?recipe=6930"
     },
     {
       "hall": "De Neve Dining",
@@ -200,24 +149,13 @@
       "hall": "De Neve Dining",
       "meal": "Lunch",
       "station": "Harvest Kitchen",
-      "name": "BBQ Beef Chili",
+      "name": "Mexican Style Deviled Shrimp (Camarones a la Diabla)",
       "tags": [
-        "High carbon footprint food item",
-        "Contains Gluten"
+        "Crustacean shellfish food item"
       ],
       "has_fish": false,
       "has_shellfish": false,
-      "recipe_url": "/menu-item/?recipe=9876"
-    },
-    {
-      "hall": "De Neve Dining",
-      "meal": "Lunch",
-      "station": "Harvest Kitchen",
-      "name": "Rustic Sausage Potato Kale Soup",
-      "tags": [],
-      "has_fish": false,
-      "has_shellfish": false,
-      "recipe_url": "/menu-item/?recipe=10041"
+      "recipe_url": "/menu-item/?recipe=3185"
     },
     {
       "hall": "De Neve Dining",
