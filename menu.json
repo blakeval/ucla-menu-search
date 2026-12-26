@@ -1,61 +1,83 @@
 {
-  "scraped_date": "2026-12-25",
+  "scraped_date": "2026-12-26",
   "date_extracted_from_page": true,
-  "scraped_at": "2026-12-25",
+  "scraped_at": "2026-12-26",
   "is_stale": false,
   "hall_dates": {
-    "Bruin Plate": "2026-12-25",
-    "De Neve Dining": "2026-12-25",
-    "Epicuria at Covel": "2026-12-25",
-    "Feast at Rieber": "2026-12-25"
+    "Bruin Plate": "2026-12-26",
+    "De Neve Dining": "2026-12-26",
+    "Epicuria at Covel": "2026-12-26",
+    "Feast at Rieber": "2026-12-26"
   },
-  "item_count": 10,
-  "total_items_seen": 38,
+  "item_count": 13,
+  "total_items_seen": 42,
   "items": [
     {
       "hall": "De Neve Dining",
       "meal": "Lunch",
-      "station": "The Front Burner",
-      "name": "Pork Torta Ahogada",
+      "station": "The Kitchen",
+      "name": "Scrambled Eggs",
       "tags": [
-        "Contains soy",
-        "Contains Gluten",
-        "Contains wheat",
-        "Contains dairy",
+        "Vegetarian food item",
+        "Low carbon footprint food item",
         "Contains egg"
       ],
       "has_fish": false,
       "has_shellfish": false,
-      "recipe_url": "/menu-item/?recipe=6367"
+      "recipe_url": "/menu-item/?recipe=6542"
     },
     {
       "hall": "De Neve Dining",
       "meal": "Lunch",
       "station": "The Kitchen",
-      "name": "Chicken Pibil Nachos w/ Jalapeno Cheese Sauce",
+      "name": "Fried Eggs",
       "tags": [
-        "Contains soy",
+        "Vegetarian food item",
+        "Low carbon footprint food item",
+        "Contains egg"
+      ],
+      "has_fish": false,
+      "has_shellfish": false,
+      "recipe_url": "/menu-item/?recipe=6121"
+    },
+    {
+      "hall": "De Neve Dining",
+      "meal": "Lunch",
+      "station": "The Kitchen",
+      "name": "Scrambled Egg Whites",
+      "tags": [
+        "Vegetarian food item",
+        "Low carbon footprint food item",
+        "Contains egg"
+      ],
+      "has_fish": false,
+      "has_shellfish": false,
+      "recipe_url": "/menu-item/?recipe=9742"
+    },
+    {
+      "hall": "De Neve Dining",
+      "meal": "Lunch",
+      "station": "The Kitchen",
+      "name": "Pork Sausage",
+      "tags": [],
+      "has_fish": false,
+      "has_shellfish": false,
+      "recipe_url": "/menu-item/?recipe=2031"
+    },
+    {
+      "hall": "De Neve Dining",
+      "meal": "Lunch",
+      "station": "The Pizzeria",
+      "name": "Shrimp Scampi Pizza",
+      "tags": [
+        "Crustacean shellfish food item",
         "Contains Gluten",
         "Contains wheat",
         "Contains dairy"
       ],
       "has_fish": false,
       "has_shellfish": false,
-      "recipe_url": "/menu-item/?recipe=1614"
-    },
-    {
-      "hall": "De Neve Dining",
-      "meal": "Lunch",
-      "station": "The Pizzeria",
-      "name": "Garlic Chicken Pizza",
-      "tags": [
-        "Contains dairy",
-        "Contains Gluten",
-        "Contains wheat"
-      ],
-      "has_fish": false,
-      "has_shellfish": false,
-      "recipe_url": "/menu-item/?recipe=1882"
+      "recipe_url": "/menu-item/?recipe=2368"
     },
     {
       "hall": "De Neve Dining",
@@ -115,18 +137,19 @@
       "hall": "De Neve Dining",
       "meal": "Lunch",
       "station": "The Grill",
-      "name": "Hot Dog Beef Olvera",
+      "name": "Maple Bacon Breakfast Burger",
       "tags": [
         "High carbon footprint food item",
-        "Contains soy",
-        "Contains wheat",
-        "Contains sesame seeds",
         "Contains dairy",
-        "Contains egg"
+        "Contains Gluten",
+        "Contains egg",
+        "Contains wheat",
+        "Contains soy",
+        "Contains sesame seeds"
       ],
       "has_fish": false,
       "has_shellfish": false,
-      "recipe_url": "/menu-item/?recipe=6930"
+      "recipe_url": "/menu-item/?recipe=2377"
     },
     {
       "hall": "De Neve Dining",
@@ -149,13 +172,25 @@
       "hall": "De Neve Dining",
       "meal": "Lunch",
       "station": "Harvest Kitchen",
-      "name": "Mexican Style Deviled Shrimp (Camarones a la Diabla)",
+      "name": "Honey Lime Chicken Thighs",
       "tags": [
-        "Crustacean shellfish food item"
+        "Contains Gluten",
+        "Contains wheat",
+        "Contains soy"
       ],
       "has_fish": false,
       "has_shellfish": false,
-      "recipe_url": "/menu-item/?recipe=3185"
+      "recipe_url": "/menu-item/?recipe=2385"
+    },
+    {
+      "hall": "De Neve Dining",
+      "meal": "Lunch",
+      "station": "Harvest Kitchen",
+      "name": "Chicken Tortilla Soup",
+      "tags": [],
+      "has_fish": false,
+      "has_shellfish": false,
+      "recipe_url": "/menu-item/?recipe=1976"
     },
     {
       "hall": "De Neve Dining",
