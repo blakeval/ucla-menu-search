@@ -1,76 +1,42 @@
 {
-  "scraped_date": "2026-12-28",
+  "scraped_date": "2026-12-29",
   "date_extracted_from_page": true,
   "scraped_at": "2026-12-29",
-  "is_stale": true,
+  "is_stale": false,
   "hall_dates": {
-    "Bruin Plate": "2026-12-28",
-    "De Neve Dining": "2026-12-28",
-    "Epicuria at Covel": "2026-12-28",
-    "Feast at Rieber": "2026-12-28"
+    "Bruin Plate": "2026-12-29",
+    "De Neve Dining": "2026-12-29",
+    "Epicuria at Covel": "2026-12-29",
+    "Feast at Rieber": "2026-12-29"
   },
-  "item_count": 13,
-  "total_items_seen": 40,
+  "item_count": 10,
+  "total_items_seen": 39,
   "items": [
     {
       "hall": "De Neve Dining",
       "meal": "Lunch",
-      "station": "The Front Burner",
-      "name": "Hawaiian Shrimp",
-      "tags": [
-        "Crustacean shellfish food item",
-        "Contains dairy",
-        "Food item prepared with alcohol"
-      ],
+      "station": "The Kitchen",
+      "name": "Orange Glazed Brazilian Chicken Wings",
+      "tags": [],
       "has_fish": false,
       "has_shellfish": false,
-      "recipe_url": "/menu-item/?recipe=7301"
-    },
-    {
-      "hall": "De Neve Dining",
-      "meal": "Lunch",
-      "station": "The Front Burner",
-      "name": "Peppered Beyond Steak",
-      "tags": [
-        "Vegan food item",
-        "Low carbon footprint food item",
-        "Contains soy",
-        "Contains Gluten",
-        "Contains wheat"
-      ],
-      "has_fish": false,
-      "has_shellfish": false,
-      "recipe_url": "/menu-item/?recipe=6182"
+      "recipe_url": "/menu-item/?recipe=2233"
     },
     {
       "hall": "De Neve Dining",
       "meal": "Lunch",
       "station": "The Kitchen",
-      "name": "Huli Huli Roasted Chicken",
+      "name": "Beyond Chicken Tenders",
       "tags": [
+        "Vegan food item",
+        "Low carbon footprint food item",
         "Contains Gluten",
         "Contains wheat",
         "Contains soy"
       ],
       "has_fish": false,
       "has_shellfish": false,
-      "recipe_url": "/menu-item/?recipe=7302"
-    },
-    {
-      "hall": "De Neve Dining",
-      "meal": "Lunch",
-      "station": "The Kitchen",
-      "name": "Coconut Crusted Tofu",
-      "tags": [
-        "Vegan food item",
-        "Low carbon footprint food item",
-        "Contains soy",
-        "Contains Gluten",
-        "Contains wheat"
-      ],
-      "has_fish": false,
-      "has_shellfish": false,
-      "recipe_url": "/menu-item/?recipe=7303"
+      "recipe_url": "/menu-item/?recipe=6188"
     },
     {
       "hall": "De Neve Dining",
@@ -130,35 +96,16 @@
       "hall": "De Neve Dining",
       "meal": "Lunch",
       "station": "The Grill",
-      "name": "Big Island Burger",
-      "tags": [
-        "High carbon footprint food item",
-        "Contains soy",
-        "Contains Gluten",
-        "Contains wheat",
-        "Contains sesame seeds",
-        "Contains dairy",
-        "Contains egg"
-      ],
-      "has_fish": false,
-      "has_shellfish": false,
-      "recipe_url": "/menu-item/?recipe=3848"
-    },
-    {
-      "hall": "De Neve Dining",
-      "meal": "Lunch",
-      "station": "The Grill",
-      "name": "Chicken Katsu Sandwich",
+      "name": "Piri Piri Chicken Sandwich",
       "tags": [
         "Contains soy",
         "Contains Gluten",
         "Contains wheat",
-        "Contains sesame seeds",
-        "Contains egg"
+        "Contains sesame seeds"
       ],
       "has_fish": false,
       "has_shellfish": false,
-      "recipe_url": "/menu-item/?recipe=2434"
+      "recipe_url": "/menu-item/?recipe=2576"
     },
     {
       "hall": "De Neve Dining",
@@ -181,26 +128,21 @@
       "hall": "De Neve Dining",
       "meal": "Lunch",
       "station": "Harvest Kitchen",
-      "name": "Hawaiian Roasted Pork",
-      "tags": [
-        "Contains soy",
-        "Contains Gluten",
-        "Contains wheat",
-        "Food item prepared with alcohol"
-      ],
+      "name": "Brazilian Braised Pork",
+      "tags": [],
       "has_fish": false,
       "has_shellfish": false,
-      "recipe_url": "/menu-item/?recipe=6125"
+      "recipe_url": "/menu-item/?recipe=9875"
     },
     {
       "hall": "De Neve Dining",
       "meal": "Lunch",
       "station": "Harvest Kitchen",
-      "name": "Chicken Noodle Soup",
+      "name": "Chicken Tortilla Soup",
       "tags": [],
       "has_fish": false,
       "has_shellfish": false,
-      "recipe_url": "/menu-item/?recipe=124"
+      "recipe_url": "/menu-item/?recipe=1976"
     },
     {
       "hall": "De Neve Dining",
