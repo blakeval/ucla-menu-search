@@ -1,76 +1,47 @@
 {
-  "scraped_date": "2026-12-31",
+  "scraped_date": "2027-01-01",
   "date_extracted_from_page": true,
-  "scraped_at": "2026-12-31",
+  "scraped_at": "2027-01-01",
   "is_stale": false,
   "hall_dates": {
-    "Bruin Plate": "2026-12-31",
-    "De Neve Dining": "2026-12-31",
-    "Epicuria at Covel": "2026-12-31",
-    "Feast at Rieber": "2026-12-31"
+    "Bruin Plate": "2027-01-01",
+    "De Neve Dining": "2027-01-01",
+    "Epicuria at Covel": "2027-01-01",
+    "Feast at Rieber": "2027-01-01"
   },
-  "item_count": 12,
-  "total_items_seen": 39,
+  "item_count": 8,
+  "total_items_seen": 38,
   "items": [
     {
       "hall": "De Neve Dining",
       "meal": "Lunch",
-      "station": "The Kitchen",
-      "name": "Country Fried Beef Steak",
+      "station": "The Front Burner",
+      "name": "Smash Beef Tacos",
       "tags": [
         "High carbon footprint food item",
-        "Contains soy",
-        "Contains Gluten",
-        "Contains wheat"
-      ],
-      "has_fish": false,
-      "has_shellfish": false,
-      "recipe_url": "/menu-item/?recipe=7343"
-    },
-    {
-      "hall": "De Neve Dining",
-      "meal": "Lunch",
-      "station": "The Kitchen",
-      "name": "Steak Cut Fries",
-      "tags": [
-        "Vegan food item",
-        "Low carbon footprint food item",
-        "Contains soy"
-      ],
-      "has_fish": false,
-      "has_shellfish": false,
-      "recipe_url": "/menu-item/?recipe=2665"
-    },
-    {
-      "hall": "De Neve Dining",
-      "meal": "Lunch",
-      "station": "The Kitchen",
-      "name": "Beyond Chicken Tenders",
-      "tags": [
-        "Vegan food item",
-        "Low carbon footprint food item",
+        "Halal food item",
         "Contains Gluten",
         "Contains wheat",
-        "Contains soy"
+        "Contains dairy"
       ],
       "has_fish": false,
       "has_shellfish": false,
-      "recipe_url": "/menu-item/?recipe=6188"
+      "recipe_url": "/menu-item/?recipe=2760"
     },
     {
       "hall": "De Neve Dining",
       "meal": "Lunch",
-      "station": "The Pizzeria",
-      "name": "Meatball Pizza",
+      "station": "The Front Burner",
+      "name": "Smash Beyond Taco",
       "tags": [
-        "High carbon footprint food item",
-        "Contains dairy",
+        "Vegetarian food item",
         "Contains Gluten",
-        "Contains wheat"
+        "Contains wheat",
+        "Contains dairy"
       ],
       "has_fish": false,
       "has_shellfish": false,
-      "recipe_url": "/menu-item/?recipe=3818"
+      "recipe_url": "/menu-item/?recipe=2763"
     },
     {
       "hall": "De Neve Dining",
@@ -130,23 +101,6 @@
       "hall": "De Neve Dining",
       "meal": "Lunch",
       "station": "The Grill",
-      "name": "Mushroom & Swiss Turkey Burger",
-      "tags": [
-        "Contains dairy",
-        "Contains Gluten",
-        "Contains egg",
-        "Contains wheat",
-        "Contains soy",
-        "Contains sesame seeds"
-      ],
-      "has_fish": false,
-      "has_shellfish": false,
-      "recipe_url": "/menu-item/?recipe=7092"
-    },
-    {
-      "hall": "De Neve Dining",
-      "meal": "Lunch",
-      "station": "The Grill",
       "name": "Beyond Burger",
       "tags": [
         "Vegan food item",
@@ -164,21 +118,13 @@
       "hall": "De Neve Dining",
       "meal": "Lunch",
       "station": "Harvest Kitchen",
-      "name": "Lemon Garlic Chicken Thighs",
-      "tags": [],
+      "name": "Mesquite BBQ Chicken",
+      "tags": [
+        "Contains Gluten"
+      ],
       "has_fish": false,
       "has_shellfish": false,
-      "recipe_url": "/menu-item/?recipe=2692"
-    },
-    {
-      "hall": "De Neve Dining",
-      "meal": "Lunch",
-      "station": "Harvest Kitchen",
-      "name": "Chicken Tortilla Soup",
-      "tags": [],
-      "has_fish": false,
-      "has_shellfish": false,
-      "recipe_url": "/menu-item/?recipe=1976"
+      "recipe_url": "/menu-item/?recipe=6366"
     },
     {
       "hall": "De Neve Dining",
